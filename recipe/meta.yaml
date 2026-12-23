@@ -3,14 +3,14 @@
 
 package:
   name: r-mwcsr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: {{ cran_mirror }}/src/contrib/Archive/mwcsr/mwcsr_{{ version }}.tar.gz
   sha256: c9d75998c882ce4df869013a271518e44e2656972deb1b1fd2acec80158d5501
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
